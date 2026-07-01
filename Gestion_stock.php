@@ -6,6 +6,7 @@ function diminuerStock($medicament, $quantite)
 }
 function reapprovisionner($medicament, $quantite)
 {
-    $medicament->quantite += $quantite;
+    $medicament->quantite -= $quantite;
 }
+echo "Amélioration de la gestion du stock";
 ?>
